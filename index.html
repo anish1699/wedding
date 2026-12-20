@@ -3,7 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Wedding Invitation — Aarav &amp; Ananya</title>
+  <title>Aditya &amp; Maithili — Wedding Invitation | 15 Feb 2027</title>
+
+  <!-- WhatsApp & Social Share Open Graph Preview Tags -->
+  <meta property="og:title" content="Aditya &amp; Maithili — Wedding Invitation | 15 Feb 2027" />
+  <meta property="og:description" content="Together with the Ladkhedkar &amp; Warkhedkar families, we invite you to celebrate the wedding of Aditya &amp; Maithili in Nagpur." />
+  <meta property="og:image" content="photo1.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+
   <!-- Google Fonts: Cormorant Garamond & Lato -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -73,7 +81,6 @@
       pointer-events: none;
     }
 
-    /* Gold 8-Point Star Preloader */
     .star-draw-line {
       stroke-dasharray: 440;
       stroke-dashoffset: 440;
@@ -84,7 +91,6 @@
       to { stroke-dashoffset: 0; }
     }
 
-    /* 3D Box Stage */
     .box-stage {
       position: relative;
       width: 268px;
@@ -98,7 +104,6 @@
       transform: scale(0.97);
     }
 
-    /* Emerald Lacquer Box Base with Gold Corner Brackets */
     .box-base {
       position: absolute;
       inset: 0;
@@ -115,7 +120,6 @@
       overflow: hidden;
     }
 
-    /* Gold Corner Brackets on Box Base */
     .box-corner {
       position: absolute;
       width: 28px;
@@ -130,7 +134,6 @@
     .box-corner.bl { bottom: 8px; left: 8px; border-width: 0 0 2px 2px; border-bottom-left-radius: 12px; }
     .box-corner.br { bottom: 8px; right: 8px; border-width: 0 2px 2px 0; border-bottom-right-radius: 12px; }
 
-    /* Warm Golden Light Beams Pouring Through Lattice */
     .box-inner-radiance {
       position: absolute;
       inset: 12px;
@@ -176,7 +179,6 @@
       transform: scale(1.75) rotate(38deg);
     }
 
-    /* Carved Ivory Jaali Lattice Lid */
     .box-lid {
       position: absolute;
       inset: -2px;
@@ -264,17 +266,16 @@
       justify-content: space-between;
       padding: 1.25rem 1.1rem 0.9rem;
       overflow: hidden;
-      background: rgba(255, 253, 249, 0.78);
+      background: rgba(255, 253, 249, 0.82);
     }
 
-    /* Soft Blurred Slowly Zooming Photo #1 Background (Animates only transform!) */
     .hero-photo-layer {
       position: absolute;
       inset: -6%;
       background-size: cover;
-      background-position: center;
-      opacity: 0.24;
-      filter: blur(4px);
+      background-position: center 22%;
+      opacity: 0.28;
+      filter: blur(3.5px);
       transform: scale(1);
       animation: heroSlowZoom 20s ease-in-out infinite alternate;
       will-change: transform;
@@ -286,7 +287,6 @@
       100% { transform: scale(1.12); }
     }
 
-    /* Letter-by-letter reveal (Animates only opacity & transform) */
     .char-reveal {
       display: inline-block;
       opacity: 0;
@@ -340,7 +340,6 @@
     .gold-scroll-rod::before { left: -12px; }
     .gold-scroll-rod::after { right: -12px; }
 
-    /* Parchment Unroll Container (Uses transform: scaleY for 60fps mobile smoothness) */
     .parchment-unroll-wrap {
       width: 92%;
       overflow: hidden;
@@ -411,14 +410,14 @@
     }
 
     .story-3d-stage {
-      height: 405px;
+      height: 415px;
     }
 
     .story-card-3d {
-      width: 264px;
-      height: 382px;
-      margin-left: -132px;
-      border-radius: 132px 132px 22px 22px;
+      width: 268px;
+      height: 392px;
+      margin-left: -134px;
+      border-radius: 134px 134px 22px 22px;
       border: 2.5px solid var(--gold);
     }
 
@@ -462,7 +461,6 @@
       stroke-dashoffset: 0;
     }
 
-    /* Battery-Saver Off-Screen Animation Pause */
     .anim-paused,
     .anim-paused * {
       animation-play-state: paused !important;
@@ -475,7 +473,6 @@
   <!-- 1. OPENING: 3D EMERALD LACQUER BOX & CARVED IVORY JAALI LID           -->
   <!-- ===================================================================== -->
   <div id="opening-overlay" class="marble-surface" aria-label="Wedding Invitation Box">
-    <!-- Pre-rendered Parallax Jasmine & Rose Layer -->
     <canvas id="opening-floral-canvas" class="absolute inset-0 w-full h-full pointer-events-none opacity-75"></canvas>
 
     <!-- Gold 8-Point Star Preloader -->
@@ -492,13 +489,11 @@
       </p>
     </div>
 
-    <!-- 3D Emerald Lacquer Box (Shown once preloaded) -->
+    <!-- 3D Emerald Lacquer Box -->
     <div id="box-stage-wrap" class="hidden flex-col items-center z-20">
       <div id="lacquer-box" class="box-stage" role="button" tabindex="0" aria-label="Tap the box to open">
-        <!-- Golden Light Beams Pouring Through Cutouts -->
         <div class="light-beams"></div>
 
-        <!-- Emerald Lacquer Base -->
         <div class="box-base">
           <div class="box-corner tl"></div>
           <div class="box-corner tr"></div>
@@ -507,7 +502,7 @@
           <div class="box-inner-radiance"></div>
           <div class="relative z-10 text-center">
             <span id="box-monogram-text" class="font-serif-royal text-3xl font-bold text-[#06392e] tracking-widest">
-              A &amp; A
+              A &amp; M
             </span>
           </div>
         </div>
@@ -522,12 +517,9 @@
                 <circle cx="0" cy="0" r="1.4" fill="#b8892f" fill-opacity="0.4" />
               </pattern>
             </defs>
-            <!-- Carved Lattice Border -->
             <rect x="6" y="6" width="238" height="238" rx="20" fill="url(#ivoryJaaliGrid)" stroke="#b8892f" stroke-width="1.6" />
-            <!-- Mughal Arch Frame on Lid -->
             <path d="M36 216 L36 96 Q36 44 125 24 Q214 44 214 96 L214 216 Z"
                   fill="rgba(255, 253, 248, 0.88)" stroke="#0b5d4b" stroke-width="1.8" />
-            <!-- Raised Antique Gold Ganesh Ji Medallion -->
             <circle cx="125" cy="122" r="48" fill="#fffdf8" stroke="#b8892f" stroke-width="2.5" />
             <circle cx="125" cy="122" r="41" fill="none" stroke="#0b5d4b" stroke-width="1" stroke-dasharray="3 3" />
             <g transform="translate(125, 122)" fill="none" stroke="#b8892f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
@@ -584,15 +576,10 @@
   <img id="floral-bl" alt="" class="corner-floral bottom-0 left-0 w-32 h-32 opacity-90" style="transform: scaleY(-1);" />
   <img id="floral-br" alt="" class="corner-floral bottom-0 right-0 w-32 h-32 opacity-90" style="transform: scale(-1);" />
 
-  <!-- Floating Bottom-Right Controls: Music Toggle / Our Song + Discreet Customize Drawer -->
-  <div class="fixed bottom-4 right-4 z-50 flex items-center gap-2">
-    <a id="youtube-song-btn" href="#" target="_blank" rel="noopener noreferrer"
-       class="hidden items-center gap-1.5 px-3 py-2 rounded-full bg-[#fffdf8]/95 border border-[#b8892f] text-[#0b5d4b] text-xs font-semibold shadow-lg">
-      <span>♪ Our Song</span>
-    </a>
-
+  <!-- Discreet Floating Top-Right Music Control -->
+  <div class="fixed top-4 right-12 z-50 flex items-center gap-2">
     <button id="music-toggle-btn" type="button" aria-label="Toggle Background Music"
-            class="w-10 h-10 rounded-full bg-[#0b5d4b] text-[#f7e8c4] border border-[#b8892f] shadow-lg flex items-center justify-center active:scale-90 transition-transform">
+            class="w-9 h-9 rounded-full bg-[#0b5d4b]/95 text-[#f7e8c4] border border-[#b8892f] shadow-lg flex items-center justify-center active:scale-90 transition-transform">
       <svg id="icon-sound-on" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
         <path d="M11 5L6 9H2v6h4l5 4V5z" />
         <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
@@ -604,103 +591,11 @@
         <line x1="17" y1="9" x2="23" y2="15" />
       </svg>
     </button>
-
-    <button id="open-customizer-btn" type="button" aria-label="Customize Invitation Details"
-            title="Customize Invitation Details"
-            class="w-10 h-10 rounded-full bg-[#fffdf8]/95 text-[#0b5d4b] border border-[#b8892f] shadow-lg flex items-center justify-center active:scale-90 transition-transform">
-      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <path d="M12 20h9" />
-        <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
-      </svg>
-    </button>
   </div>
 
   <!-- Toast Notification -->
   <div id="toast-banner" class="fixed top-16 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-full bg-[#06392e] text-[#f7e8c4] border border-[#b8892f] text-xs tracking-wide shadow-xl opacity-0 pointer-events-none transition-opacity duration-300">
     Copied to clipboard
-  </div>
-
-  <!-- Discreet Live Customizer Modal (Allows testing names, dates, photos, MP3 & language in-browser) -->
-  <div id="customizer-modal" class="fixed inset-0 z-[110] hidden items-end sm:items-center justify-center bg-black/50 p-3">
-    <div class="w-full max-w-md max-h-[85vh] overflow-y-auto rounded-3xl bg-[#fffdf9] border-2 border-[#b8892f] p-5 shadow-2xl">
-      <div class="flex items-center justify-between border-b border-[#b8892f]/30 pb-3">
-        <div>
-          <h4 class="font-serif-royal text-2xl font-bold text-[#0b5d4b]">Customize Invitation</h4>
-          <p class="text-[11px] text-[#6c6357]">Preview your details, local photos &amp; MP3 live</p>
-        </div>
-        <button id="close-customizer-btn" type="button" class="w-8 h-8 rounded-full bg-[#f5f0e6] text-[#0b5d4b] font-bold">✕</button>
-      </div>
-
-      <form id="customizer-form" class="mt-4 space-y-3 text-xs">
-        <div class="grid grid-cols-2 gap-2.5">
-          <div>
-            <label class="block font-semibold text-[#0b5d4b] mb-1">Groom's Full Name</label>
-            <input id="inp-groom" type="text" class="w-full px-3 py-2 rounded-xl border border-[#b8892f]/50 bg-[#fbf9f4]" />
-          </div>
-          <div>
-            <label class="block font-semibold text-[#0b5d4b] mb-1">Bride's Full Name</label>
-            <input id="inp-bride" type="text" class="w-full px-3 py-2 rounded-xl border border-[#b8892f]/50 bg-[#fbf9f4]" />
-          </div>
-        </div>
-
-        <div>
-          <label class="block font-semibold text-[#0b5d4b] mb-1">Groom's Parents</label>
-          <input id="inp-groom-parents" type="text" class="w-full px-3 py-2 rounded-xl border border-[#b8892f]/50 bg-[#fbf9f4]" />
-        </div>
-
-        <div>
-          <label class="block font-semibold text-[#0b5d4b] mb-1">Bride's Parents</label>
-          <input id="inp-bride-parents" type="text" class="w-full px-3 py-2 rounded-xl border border-[#b8892f]/50 bg-[#fbf9f4]" />
-        </div>
-
-        <div class="grid grid-cols-2 gap-2.5">
-          <div>
-            <label class="block font-semibold text-[#0b5d4b] mb-1">Wedding Date &amp; Time</label>
-            <input id="inp-date-iso" type="datetime-local" class="w-full px-3 py-2 rounded-xl border border-[#b8892f]/50 bg-[#fbf9f4]" />
-          </div>
-          <div>
-            <label class="block font-semibold text-[#0b5d4b] mb-1">Language Mode</label>
-            <select id="inp-lang" class="w-full px-3 py-2 rounded-xl border border-[#b8892f]/50 bg-[#fbf9f4]">
-              <option value="en">English</option>
-              <option value="hi">Hindi (हिन्दी)</option>
-              <option value="both">Bilingual (English &amp; हिन्दी)</option>
-            </select>
-          </div>
-        </div>
-
-        <div>
-          <label class="block font-semibold text-[#0b5d4b] mb-1">Venue Name &amp; Address</label>
-          <input id="inp-venue" type="text" class="w-full px-3 py-2 rounded-xl border border-[#b8892f]/50 bg-[#fbf9f4]" />
-        </div>
-
-        <div>
-          <label class="block font-semibold text-[#0b5d4b] mb-1">Google Maps Link</label>
-          <input id="inp-maps" type="url" class="w-full px-3 py-2 rounded-xl border border-[#b8892f]/50 bg-[#fbf9f4]" />
-        </div>
-
-        <div>
-          <label class="block font-semibold text-[#0b5d4b] mb-1">Closing Family Line</label>
-          <input id="inp-closing" type="text" class="w-full px-3 py-2 rounded-xl border border-[#b8892f]/50 bg-[#fbf9f4]" />
-        </div>
-
-        <div class="grid grid-cols-2 gap-2.5">
-          <div>
-            <label class="block font-semibold text-[#0b5d4b] mb-1">Upload Photos (Multiple)</label>
-            <input id="inp-photos" type="file" accept="image/*" multiple class="w-full text-[11px]" />
-          </div>
-          <div>
-            <label class="block font-semibold text-[#0b5d4b] mb-1">Upload Music (MP3)</label>
-            <input id="inp-mp3" type="file" accept="audio/*" class="w-full text-[11px]" />
-          </div>
-        </div>
-
-        <div class="pt-2 flex gap-2">
-          <button type="submit" class="flex-1 py-2.5 rounded-full bg-[#0b5d4b] text-[#f7e8c4] border border-[#b8892f] font-bold uppercase tracking-wider">
-            Apply to Invitation
-          </button>
-        </div>
-      </form>
-    </div>
   </div>
 
   <!-- ===================================================================== -->
@@ -739,11 +634,11 @@
             Together with their families
           </p>
 
-          <h1 id="hero-groom" class="font-serif-royal text-4xl sm:text-[42px] font-bold text-[#0b5d4b] leading-tight">
-            Aarav Sharma
+          <h1 id="hero-groom" class="font-serif-royal text-[34px] sm:text-[38px] font-bold text-[#0b5d4b] leading-tight">
+            Aditya Ladkhedkar
           </h1>
-          <p id="hero-groom-parents" class="text-xs text-[#544d43] mt-0.5 tracking-wide">
-            Son of Mr. Rajesh Sharma &amp; Mrs. Sunita Sharma
+          <p id="hero-groom-parents" class="text-xs text-[#4a4339] mt-0.5 tracking-wide">
+            Son of Sandeep &amp; Priti Ladkhedkar
           </p>
 
           <div class="my-2 flex items-center justify-center gap-3">
@@ -752,15 +647,15 @@
             <span class="h-[1px] w-10 bg-gradient-to-l from-transparent to-[#b8892f]"></span>
           </div>
 
-          <h2 id="hero-bride" class="font-serif-royal text-4xl sm:text-[42px] font-bold text-[#0b5d4b] leading-tight">
-            Ananya Verma
+          <h2 id="hero-bride" class="font-serif-royal text-[34px] sm:text-[38px] font-bold text-[#0b5d4b] leading-tight">
+            Maithili Warkhedkar
           </h2>
-          <p id="hero-bride-parents" class="text-xs text-[#544d43] mt-0.5 tracking-wide">
-            Daughter of Mr. Vikram Verma &amp; Mrs. Meera Verma
+          <p id="hero-bride-family" class="text-xs text-[#4a4339] mt-0.5 tracking-wide">
+            With blessings of the Warkhedkar &amp; Ladkhedkar families
           </p>
 
-          <p id="hero-invite-line" class="mt-3.5 font-serif-royal italic text-base text-[#363029] leading-snug max-w-[275px] mx-auto">
-            Request the honour of your presence at their wedding celebrations
+          <p id="hero-invite-line" class="mt-3.5 font-serif-royal italic text-base text-[#2f2a24] leading-snug max-w-[275px] mx-auto">
+            Request the pleasure of your company at their wedding celebrations
           </p>
         </div>
 
@@ -786,30 +681,27 @@
         <!-- Unrolling Ivory Parchment -->
         <div id="parchment-wrap" class="parchment-unroll-wrap" style="max-height: 22px;">
           <div id="parchment-sheet" class="parchment-sheet px-4 py-5 text-center" style="transform: scaleY(0.15); opacity: 0.25;">
-            <!-- Gold Arabesque Border + Jasmine Corners -->
-            <div class="relative border border-[#b8892f]/70 rounded-xl p-4 bg-[#fffdf9]/85">
-              <!-- Tiny Corner Jasmine Dots -->
+            <div class="relative border border-[#b8892f]/70 rounded-xl p-4 bg-[#fffdf9]/90">
               <span class="absolute top-1.5 left-1.5 w-2 h-2 rounded-full bg-[#0b5d4b]/40"></span>
               <span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-[#0b5d4b]/40"></span>
               <span class="absolute bottom-1.5 left-1.5 w-2 h-2 rounded-full bg-[#0b5d4b]/40"></span>
               <span class="absolute bottom-1.5 right-1.5 w-2 h-2 rounded-full bg-[#0b5d4b]/40"></span>
 
-              <!-- Ganesh Ji Motif -->
               <div class="w-9 h-9 mx-auto mb-1 rounded-full border border-[#b8892f] flex items-center justify-center bg-[#fbf9f4]">
                 <span class="font-serif-royal text-base font-bold text-[#b8892f]">ॐ</span>
               </div>
               <p id="std-sub" class="text-[10px] uppercase tracking-[0.24em] text-[#8c6b28] font-bold">
-                The Wedding Ceremony
+                Shaadi &amp; Pheras
               </p>
               <p id="std-date-text" class="font-serif-royal text-2xl font-bold text-[#0b5d4b] mt-1">
-                Friday, 18 December 2026
+                Monday, 15 February 2027
               </p>
               <p id="std-pheras-text" class="text-xs text-[#544d43] mt-1">
-                Pheras at 4:30 PM onwards
+                Shubh Muhurat · 11:30 AM onwards
               </p>
               <div class="my-2.5 h-[1px] w-20 mx-auto bg-[#b8892f]/50"></div>
-              <p id="std-venue-text" class="font-serif-royal italic text-base text-[#0b5d4b]">
-                The Rambagh Palace, Jaipur
+              <p id="std-venue-text" class="font-serif-royal italic text-lg text-[#0b5d4b] font-semibold">
+                Nagpur, Maharashtra
               </p>
             </div>
           </div>
@@ -818,15 +710,13 @@
         <!-- Bottom Gold Scroll Rod -->
         <div class="gold-scroll-rod w-full"></div>
 
-        <!-- Hanging Emerald Silk Tassel with Gold Thread Wrapping -->
+        <!-- Hanging Emerald Silk Tassel -->
         <div id="tassel-handle" class="tassel-pull-zone flex flex-col items-center -mt-1 pt-1 pb-2 px-6"
              role="button" tabindex="0" aria-label="Pull or tap emerald tassel to unroll Save the Date">
           <div class="w-4 h-3 rounded-t-sm bg-gradient-to-b from-[#f5da98] to-[#b8892f] border border-[#6b4b11]"></div>
           <svg width="36" height="60" viewBox="0 0 36 64" fill="none">
-            <!-- Gold Thread Wrapping -->
             <rect x="12" y="0" width="12" height="7" rx="2" fill="#b8892f" />
             <line x1="12" y1="3.5" x2="24" y2="3.5" stroke="#fae5b0" stroke-width="1" />
-            <!-- Emerald Silk Strands -->
             <path d="M12 7 L24 7 L30 58 Q18 63 6 58 Z" fill="url(#emeraldSilkGrad)" />
             <line x1="15" y1="9" x2="12" y2="58" stroke="#137a63" stroke-width="1" />
             <line x1="18" y1="9" x2="18" y2="60" stroke="#fae5b0" stroke-width="0.9" stroke-opacity="0.65" />
@@ -839,7 +729,6 @@
             </defs>
           </svg>
 
-          <!-- Animated Finger Hint -->
           <div id="tassel-hint" class="flex flex-col items-center mt-1">
             <span class="finger-tug text-lg">👆</span>
             <span id="tassel-hint-label" class="text-[11px] uppercase tracking-[0.2em] text-[#0b5d4b] font-bold">
@@ -880,7 +769,7 @@
       <div id="festivities-dots" class="flex items-center justify-center gap-2 mt-3"></div>
     </section>
 
-    <!-- 5. OUR STORY — SWIPEABLE 3D PHOTO CAROUSEL -->
+    <!-- 5. OUR STORY — SWIPEABLE 3D PHOTO CAROUSEL (ALL 6 PHOTOS) -->
     <section id="story-section" class="py-12 flex flex-col items-center section-reveal">
       <p id="story-kicker" class="text-[11px] uppercase tracking-[0.28em] text-[#b8892f] font-bold mb-1">Cherished Moments</p>
       <h3 id="story-heading" class="font-serif-royal text-3xl font-bold text-[#0b5d4b] mb-1.5">Our Story</h3>
@@ -893,15 +782,12 @@
     <!-- 6. GRAND RECEPTION CARD -->
     <section id="reception-section" class="px-5 py-10 section-reveal">
       <div class="relative rounded-3xl bg-gradient-to-br from-[#0b5d4b] via-[#074437] to-[#042b22] p-6 text-center border-2 border-[#b8892f] shadow-2xl overflow-hidden">
-        <!-- Double-Line Arabesque Inner Frame -->
         <div class="relative rounded-2xl border border-[#e2be73]/45 p-5">
-          <!-- Twinkling Gold Sparkles -->
           <div class="gold-sparkle" style="top: 14%; left: 16%;"></div>
           <div class="gold-sparkle" style="top: 22%; right: 18%; animation-delay: 0.7s;"></div>
           <div class="gold-sparkle" style="bottom: 20%; left: 22%; animation-delay: 1.4s;"></div>
           <div class="gold-sparkle" style="bottom: 16%; right: 15%; animation-delay: 2.0s;"></div>
 
-          <!-- Blooming White Roses in Two Opposite Corners -->
           <img id="rec-rose-tl" alt="" class="bloom-rose absolute -top-5 -left-5 w-24 h-24 pointer-events-none" />
           <img id="rec-rose-br" alt="" class="bloom-rose absolute -bottom-5 -right-5 w-24 h-24 pointer-events-none" style="transform: rotate(180deg);" />
 
@@ -910,13 +796,13 @@
             <h3 id="rec-heading" class="font-serif-royal text-3xl font-bold text-[#f7e8c4] mt-1">Grand Reception</h3>
             <div class="my-3 h-[1px] w-24 mx-auto bg-gradient-to-r from-transparent via-[#e2be73] to-transparent"></div>
             <p id="rec-datetime" class="font-serif-royal text-xl text-white">
-              Saturday, 19 December 2026 · 7:30 PM
+              Wednesday, 17 February 2027 · 7:30 PM
             </p>
-            <p id="rec-venue" class="text-xs text-[#e2be73] mt-1.5 tracking-wide">
-              The Durbar Ballroom, Rambagh Palace, Jaipur
+            <p id="rec-venue" class="text-xs text-[#e2be73] mt-1.5 tracking-widest uppercase font-semibold">
+              Nagpur, Maharashtra
             </p>
             <p id="rec-note" class="mt-4 font-serif-royal italic text-base text-[#f7e8c4]/90 max-w-[260px] mx-auto">
-              Join us for an evening of dinner, toasts, and celebration under the stars
+              Join us for an evening of dinner, blessings, and celebration under the stars
             </p>
           </div>
         </div>
@@ -927,13 +813,13 @@
     <section id="location-section" class="px-5 py-10 section-reveal">
       <div class="text-center mb-5">
         <p id="loc-kicker" class="text-[11px] uppercase tracking-[0.28em] text-[#b8892f] font-bold mb-1">Venue &amp; Directions</p>
-        <h3 id="loc-heading" class="font-serif-royal text-3xl font-bold text-[#0b5d4b]">The Royal Venue</h3>
+        <h3 id="loc-heading" class="font-serif-royal text-3xl font-bold text-[#0b5d4b]">Nagpur</h3>
       </div>
 
       <div class="rounded-3xl bg-[#fffdf9] border border-[#b8892f]/75 p-4 shadow-lg">
-        <a id="map-pin-link" href="#" target="_blank" rel="noopener noreferrer"
+        <a id="map-pin-link" href="https://maps.google.com/?q=Nagpur,+Maharashtra" target="_blank" rel="noopener noreferrer"
            class="block relative rounded-2xl overflow-hidden border border-[#b8892f]/45 bg-[#f5f0e6]"
-           aria-label="Open venue in Google Maps">
+           aria-label="Open Nagpur in Google Maps">
           <svg viewBox="0 0 340 205" class="w-full h-auto block">
             <defs>
               <pattern id="arabesqueMapGrid" width="42" height="42" patternUnits="userSpaceOnUse">
@@ -943,7 +829,7 @@
             </defs>
             <rect width="340" height="205" fill="url(#arabesqueMapGrid)" />
 
-            <!-- Stylized Palace Roads -->
+            <!-- Stylized City Roads -->
             <path d="M-10 160 Q95 142 165 95 T350 45" fill="none" stroke="#e5dcc9" stroke-width="14" />
             <path d="M40 -10 Q85 95 150 135 T295 215" fill="none" stroke="#e5dcc9" stroke-width="10" />
 
@@ -965,6 +851,7 @@
               <circle cx="0" cy="8.5" r="5" fill="#ffdf78" />
               <path d="M-11 20 L11 20 L0 32 Z" fill="#b8892f" />
             </g>
+            <text x="226" y="102" font-size="10" font-weight="bold" fill="#0b5d4b" font-family="Cormorant Garamond, serif">Nagpur</text>
           </svg>
           <span class="absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-full bg-[#fffdf9]/95 border border-[#b8892f] text-[10px] font-bold text-[#0b5d4b]">
             Tap map to open ↗
@@ -972,12 +859,12 @@
         </a>
 
         <div class="mt-4 text-center">
-          <p id="loc-full-address" class="font-serif-royal text-lg font-bold text-[#0b5d4b]">
-            The Rambagh Palace, Bhawani Singh Road, Jaipur, Rajasthan
+          <p id="loc-full-address" class="font-serif-royal text-xl font-bold text-[#0b5d4b]">
+            Nagpur, Maharashtra, India
           </p>
 
           <div class="mt-4 flex items-center justify-center gap-3">
-            <a id="get-directions-btn" href="#" target="_blank" rel="noopener noreferrer"
+            <a id="get-directions-btn" href="https://maps.google.com/?q=Nagpur,+Maharashtra" target="_blank" rel="noopener noreferrer"
                class="flex-1 py-2.5 px-3 rounded-full bg-[#0b5d4b] text-[#f7e8c4] border border-[#b8892f] text-xs font-bold tracking-wider uppercase text-center shadow active:scale-95 transition-transform">
               Get Directions
             </a>
@@ -992,7 +879,6 @@
 
     <!-- 8. CLOSING BLESSING -->
     <footer id="closing-section" class="px-6 pt-10 pb-24 text-center relative section-reveal">
-      <!-- Softly Swaying, Warm-Glowing Brass Lanterns -->
       <div class="flex justify-center gap-12 mb-4">
         <svg class="lantern-sway w-8 h-14" viewBox="0 0 40 72" fill="none">
           <line x1="20" y1="0" x2="20" y2="14" stroke="#b8892f" stroke-width="1.5" />
@@ -1010,7 +896,6 @@
         </svg>
       </div>
 
-      <!-- Gold Ganesh Ji Emblem -->
       <div class="w-12 h-12 mx-auto mb-3 rounded-full border border-[#b8892f] bg-[#fffdf9] flex items-center justify-center shadow-sm">
         <span class="font-serif-royal text-xl font-bold text-[#b8892f]">ॐ</span>
       </div>
@@ -1019,196 +904,122 @@
         We can't wait to celebrate with you
       </h3>
 
-      <p id="closing-families" class="mt-3 text-xs uppercase tracking-[0.22em] text-[#8c6b28] font-bold">
-        With love, the Sharma &amp; Verma families
+      <p id="closing-families" class="mt-3 text-xs uppercase tracking-[0.2em] text-[#8c6b28] font-bold">
+        With love, the Ladkhedkar &amp; Warkhedkar families
+      </p>
+      <p id="closing-members" class="mt-1.5 font-serif-royal text-base text-[#0b5d4b] font-semibold">
+        Sandeep Ladkhedkar · Priti Ladkhedkar · Pooja Ladkhedkar
       </p>
     </footer>
   </main>
 
   <!-- ===================================================================== -->
-  <!-- SCRIPT: INVITE_CONFIG + OFFSCREEN SPRITES + 3D CAROUSELS + AUDIO      -->
+  <!-- SCRIPT: ADITYA & MAITHILI INVITE CONFIG, 3D CAROUSELS & AUDIO         -->
   <!-- ===================================================================== -->
   <script>
-    /**
-     * =====================================================================
-     * EASY-TO-EDIT INVITATION CONFIGURATION
-     * Edit these fields directly in code, or tap the small gold pencil icon
-     * at the bottom-right corner of the page to test your own names, dates,
-     * local photos, and MP3 audio live in the browser!
-     * =====================================================================
-     */
     const INVITE_CONFIG = {
-      // Language mode: 'en' (English), 'hi' (Hindi), or 'both' (Bilingual)
-      language: "en",
+      groomName: "Aditya Ladkhedkar",
+      groomParents: "Son of Sandeep & Priti Ladkhedkar",
+      brideName: "Maithili Warkhedkar",
+      monogram: "A & M",
+      closingLine: "With love, the Ladkhedkar & Warkhedkar families",
+      familyMembersLine: "Sandeep Ladkhedkar · Priti Ladkhedkar · Pooja Ladkhedkar",
 
-      // Couple & Family Details
-      groomName: "Aarav Sharma",
-      groomParents: "Son of Mr. Rajesh Sharma & Mrs. Sunita Sharma",
-      brideName: "Ananya Verma",
-      brideParents: "Daughter of Mr. Vikram Verma & Mrs. Meera Verma",
-      monogram: "A & A",
-      closingLine: "With love, the Sharma & Verma families",
+      weddingDateISO: "2027-02-15T11:30:00+05:30",
+      weddingDateDisplay: "Monday, 15 February 2027",
+      pherasTimeDisplay: "Shubh Muhurat · 11:30 AM onwards",
+      venueShort: "Nagpur, Maharashtra",
+      venueFullAddress: "Nagpur, Maharashtra, India",
+      googleMapsUrl: "https://maps.google.com/?q=Nagpur,+Maharashtra",
 
-      // Wedding Date, Pheras & Venue
-      weddingDateISO: "2026-12-18T16:30:00",
-      weddingDateDisplay: "Friday, 18 December 2026",
-      pherasTimeDisplay: "Pheras at 4:30 PM onwards",
-      venueShort: "The Rambagh Palace, Jaipur",
-      venueFullAddress: "The Rambagh Palace, Bhawani Singh Road, Jaipur, Rajasthan",
-      googleMapsUrl: "https://maps.google.com/?q=Rambagh+Palace+Jaipur",
+      receptionDateTime: "Wednesday, 17 February 2027 · 7:30 PM",
+      receptionVenue: "Nagpur, Maharashtra",
 
-      // Grand Reception Card
-      receptionDateTime: "Saturday, 19 December 2026 · 7:30 PM",
-      receptionVenue: "The Durbar Ballroom, Rambagh Palace, Jaipur",
-
-      // Music: Provide mp3Url (e.g. "./song.mp3") OR youtubeUrl (leave mp3Url "" for built-in gentle sitar/tanpura chimes)
+      // Optional MP3 path if you upload song.mp3 alongside index.html
       mp3Url: "",
-      youtubeUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
 
-      // 5 Wedding Festivities
+      // 5 Wedding Festivities (12, 13, 14, 15 & 17 Feb 2027)
       functions: [
-        {
-          name: "Haldi",
-          scene: "haldi",
-          dayDate: "Thursday, 17 Dec 2026",
-          time: "10:30 AM",
-          place: "Sunken Courtyard",
-          dressCode: "Wear Yellow",
-          swatch: "#f3c623"
-        },
         {
           name: "Mehendi",
           scene: "mehendi",
-          dayDate: "Thursday, 17 Dec 2026",
+          dayDate: "Friday, 12 Feb 2027",
           time: "4:00 PM",
-          place: "Mughal Terrace Garden",
+          place: "Nagpur",
           dressCode: "Wear Green",
-          swatch: "#1b7a56"
+          swatch: "#1f7a5c"
+        },
+        {
+          name: "Haldi",
+          scene: "haldi",
+          dayDate: "Saturday, 13 Feb 2027",
+          time: "10:30 AM",
+          place: "Nagpur",
+          dressCode: "Wear Yellow",
+          swatch: "#e5a922"
         },
         {
           name: "Sangeet",
           scene: "sangeet",
-          dayDate: "Thursday, 17 Dec 2026",
-          time: "8:00 PM",
-          place: "Crystal Pavilion",
-          dressCode: "Indo-Western",
-          swatch: "linear-gradient(135deg, #7b2cbf, #e05780)"
-        },
-        {
-          name: "Baraat & Pheras",
-          scene: "pheras",
-          dayDate: "Friday, 18 Dec 2026",
-          time: "4:30 PM",
-          place: "Royal Baradari Lawn",
-          dressCode: "Festive Traditional",
-          swatch: "linear-gradient(135deg, #b5171e, #d4af37)"
-        },
-        {
-          name: "Reception",
-          scene: "reception",
-          dayDate: "Saturday, 19 Dec 2026",
+          dayDate: "Sunday, 14 Feb 2027",
           time: "7:30 PM",
-          place: "The Durbar Ballroom",
-          dressCode: "Royal Emerald & Gold",
-          swatch: "linear-gradient(135deg, #0b5d4b, #b8892f)"
+          place: "Nagpur",
+          dressCode: "Indo-Western",
+          swatch: "#7b3f98"
+        },
+        {
+          name: "Shaadi & Pheras",
+          scene: "pheras",
+          dayDate: "Monday, 15 Feb 2027",
+          time: "11:30 AM",
+          place: "Nagpur",
+          dressCode: "Traditional Festive",
+          swatch: "#b8292f"
+        },
+        {
+          name: "Grand Reception",
+          scene: "reception",
+          dayDate: "Wednesday, 17 Feb 2027",
+          time: "7:30 PM",
+          place: "Nagpur",
+          dressCode: "Royal Evening Wear",
+          swatch: "#0b5d4b"
         }
       ],
 
-      // Couple Photos (Photo #1 is also used as the blurred zooming background on Page 1)
+      // All 6 unique couple photos (upload photo1.jpg .. photo6.jpg to your GitHub folder)
       photos: [
         {
-          url: "", // Leave empty to use built-in bespoke Mughal miniature artwork, or add "./photo1.jpg"
+          url: "photo1.jpg",
           theme: "palace",
-          caption: "Where two journeys became one under the Jaipur sky"
+          caption: "Walking hand in hand toward our forever"
         },
         {
-          url: "",
-          theme: "garden",
-          caption: "Laughter over endless cups of chai & shared dreams"
-        },
-        {
-          url: "",
-          theme: "lanterns",
-          caption: "Under a thousand lights, a promise for a lifetime"
-        },
-        {
-          url: "",
+          url: "photo2.jpg",
           theme: "arches",
-          caption: "Counting down the moments until forever begins"
+          caption: "Sealed with a ring and a lifetime promise"
+        },
+        {
+          url: "photo3.jpg",
+          theme: "garden",
+          caption: "Blooming together in love and grace"
+        },
+        {
+          url: "photo4.jpg",
+          theme: "lanterns",
+          caption: "Endless laughter in every quiet moment"
+        },
+        {
+          url: "photo5.jpg",
+          theme: "garden",
+          caption: "Playful smiles that brighten every day"
+        },
+        {
+          url: "photo6.jpg",
+          theme: "palace",
+          caption: "Side by side through every little adventure"
         }
       ]
-    };
-
-    const LANG_STRINGS = {
-      en: {
-        mantra: "|| Shri Ganeshaya Namah ||",
-        together: "Together with their families",
-        inviteLine: "Request the honour of your presence at their wedding celebrations",
-        scroll: "Scroll",
-        stdKicker: "Auspicious Date",
-        stdHeading: "Save the Date",
-        stdSub: "The Wedding Ceremony",
-        pullHint: "Pull or tap tassel to reveal",
-        calendarBtn: "Add to Calendar",
-        festKicker: "Celebrations",
-        festHeading: "Wedding Festivities",
-        festSub: "Swipe cards to explore each ceremony",
-        storyKicker: "Cherished Moments",
-        storyHeading: "Our Story",
-        storySub: "Swipe through our journey together",
-        recKicker: "Royal Evening",
-        recHeading: "Grand Reception",
-        recNote: "Join us for an evening of dinner, toasts, and celebration under the stars",
-        locKicker: "Venue & Directions",
-        locHeading: "The Royal Venue",
-        closingMsg: "We can't wait to celebrate with you"
-      },
-      hi: {
-        mantra: "|| श्री गणेशाय नमः ||",
-        together: "सपरिवार सादर आमंत्रण",
-        inviteLine: "पावन परिणय उत्सव में आपकी स्नेहमयी उपस्थिति एवं आशीर्वाद की कामना करते हैं",
-        scroll: "नीचे देखें",
-        stdKicker: "शुभ तिथि",
-        stdHeading: "शुभ विवाह",
-        stdSub: "पावन परिणय संस्कार",
-        pullHint: "खोलने के लिए लटकन खींचें या टैप करें",
-        calendarBtn: "कैलेंडर में जोड़ें",
-        festKicker: "मांगलिक कार्यक्रम",
-        festHeading: "विवाह उत्सव",
-        festSub: "प्रत्येक समारोह देखने के लिए कार्ड स्वाइप करें",
-        storyKicker: "मधुर स्मृतियाँ",
-        storyHeading: "हमारी कहानी",
-        storySub: "हमारी यादों की झलक देखने के लिए स्वाइप करें",
-        recKicker: "शाही संध्या",
-        recHeading: "भव्य स्वागत समारोह",
-        recNote: "तारों की छाँव में प्रीतिभोज एवं उत्सव में सादर आमंत्रित हैं",
-        locKicker: "विवाह स्थल",
-        locHeading: "राजसी समारोह स्थल",
-        closingMsg: "आपके स्वागत की प्रतीक्षा में"
-      },
-      both: {
-        mantra: "|| श्री गणेशाय नमः · Shri Ganeshaya Namah ||",
-        together: "Together with their families · सपरिवार सादर आमंत्रण",
-        inviteLine: "Request the honour of your presence · पावन परिणय उत्सव में सादर आमंत्रित हैं",
-        scroll: "Scroll · नीचे देखें",
-        stdKicker: "Auspicious Date · शुभ तिथि",
-        stdHeading: "Save the Date · शुभ विवाह",
-        stdSub: "The Wedding Ceremony · परिणय संस्कार",
-        pullHint: "Pull or tap tassel · लटकन खींचें",
-        calendarBtn: "Add to Calendar",
-        festKicker: "Celebrations · मांगलिक कार्यक्रम",
-        festHeading: "Wedding Festivities · विवाह उत्सव",
-        festSub: "Swipe cards · कार्ड स्वाइप करें",
-        storyKicker: "Cherished Moments · मधुर स्मृतियाँ",
-        storyHeading: "Our Story · हमारी कहानी",
-        storySub: "Swipe through our journey · स्वाइप करें",
-        recKicker: "Royal Evening · शाही संध्या",
-        recHeading: "Grand Reception · स्वागत समारोह",
-        recNote: "Join us for dinner & celebration · प्रीतिभोज में सादर आमंत्रित हैं",
-        locKicker: "Venue & Directions · विवाह स्थल",
-        locHeading: "The Royal Venue · समारोह स्थल",
-        closingMsg: "We can't wait to celebrate with you · आपके स्वागत की प्रतीक्षा में"
-      }
     };
 
     /* =====================================================================
@@ -1340,9 +1151,8 @@
       ctx.restore();
 
       ctx.save();
-      ctx.globalAlpha = 0.55;
+      ctx.globalAlpha = 0.58;
       if (sceneKey === "haldi") {
-        // Marigold Garlands & Brass Urli Bowl
         for (let x = 36; x <= 284; x += 49) {
           ctx.strokeStyle = "#b45309";
           ctx.lineWidth = 2;
@@ -1357,13 +1167,11 @@
             ctx.fill();
           }
         }
-        // Brass Urli Bowl with Floating Petals
         ctx.beginPath();
         ctx.ellipse(160, 225, 44, 18, 0, 0, Math.PI);
         ctx.fillStyle = "#b8892f";
         ctx.fill();
       } else if (sceneKey === "mehendi") {
-        // Henna-Patterned Hands & Peacock Motif
         ctx.strokeStyle = "#0b5d4b";
         ctx.lineWidth = 2;
         [105, 215].forEach((cx) => {
@@ -1374,7 +1182,6 @@
           }
         });
       } else if (sceneKey === "sangeet") {
-        // Silhouettes of Dancers under Fairy Lights
         for (let i = 0; i < 20; i++) {
           ctx.beginPath();
           ctx.arc(30 + ((i * 57) % 260), 35 + ((i * 41) % 150), 5.5, 0, Math.PI * 2);
@@ -1387,12 +1194,10 @@
         ctx.arc(190, 175, 14, 0, Math.PI * 2);
         ctx.fill();
       } else if (sceneKey === "pheras") {
-        // Sacred Floral Mandap & Agni Fire
         ctx.fillStyle = "#b91c1c";
         ctx.fillRect(68, 78, 11, 175);
         ctx.fillRect(241, 78, 11, 175);
         ctx.fillRect(60, 72, 200, 12);
-        // Sacred Agni Flame
         ctx.beginPath();
         ctx.moveTo(160, 178);
         ctx.quadraticCurveTo(182, 212, 160, 232);
@@ -1400,7 +1205,6 @@
         ctx.fillStyle = "#f97316";
         ctx.fill();
       } else if (sceneKey === "reception") {
-        // Royal Palace Arches & Chandeliers
         ctx.strokeStyle = "#064e3b";
         ctx.lineWidth = 2.5;
         [95, 160, 225].forEach((cx) => {
@@ -1409,17 +1213,20 @@
           ctx.stroke();
         });
       } else {
-        // Bespoke Romantic Couple & Mughal Garden Scene for Story Cards
-        ctx.strokeStyle = accent;
-        ctx.lineWidth = 2.5;
+        // Monogram & Mughal Arch Botanical Fallback for Story Photos
+        ctx.strokeStyle = "#b8892f";
+        ctx.lineWidth = 2;
         ctx.beginPath();
-        ctx.arc(160, 165, 84, Math.PI, 0);
+        ctx.arc(160, 185, 86, Math.PI, 0);
+        ctx.lineTo(246, 300);
+        ctx.lineTo(74, 300);
+        ctx.closePath();
         ctx.stroke();
-        ctx.fillStyle = accent;
-        ctx.beginPath();
-        ctx.arc(142, 175, 15, 0, Math.PI * 2);
-        ctx.arc(178, 180, 14, 0, Math.PI * 2);
-        ctx.fill();
+
+        ctx.fillStyle = "#0b5d4b";
+        ctx.font = "bold 34px 'Cormorant Garamond', Georgia, serif";
+        ctx.textAlign = "center";
+        ctx.fillText("A & M", 160, 215);
       }
       ctx.restore();
 
@@ -1439,12 +1246,9 @@
     }
 
     /* =====================================================================
-       2. APPLY INVITE_CONFIG & LANGUAGE TO DOM
+       2. APPLY INVITE_CONFIG TO DOM
        ===================================================================== */
     function renderInvitationContent() {
-      const lang = LANG_STRINGS[INVITE_CONFIG.language] || LANG_STRINGS.en;
-
-      // Corner & Reception Floral Sprays
       const mixedSprite = rasterizeFloralSprite("mixed");
       const roseSprite = rasterizeFloralSprite("roses");
       ["floral-tl", "floral-tr", "floral-bl", "floral-br"].forEach((id) => {
@@ -1453,35 +1257,10 @@
       document.getElementById("rec-rose-tl").src = roseSprite;
       document.getElementById("rec-rose-br").src = roseSprite;
 
-      // Localized Labels
-      document.getElementById("hero-mantra").textContent = lang.mantra;
-      document.getElementById("hero-together").textContent = lang.together;
-      document.getElementById("hero-invite-line").textContent = lang.inviteLine;
-      document.getElementById("hero-scroll-label").textContent = lang.scroll;
-      document.getElementById("std-kicker").textContent = lang.stdKicker;
-      document.getElementById("std-heading").textContent = lang.stdHeading;
-      document.getElementById("std-sub").textContent = lang.stdSub;
-      document.getElementById("tassel-hint-label").textContent = lang.pullHint;
-      document.getElementById("calendar-btn-label").textContent = lang.calendarBtn;
-      document.getElementById("fest-kicker").textContent = lang.festKicker;
-      document.getElementById("fest-heading").textContent = lang.festHeading;
-      document.getElementById("fest-sub").textContent = lang.festSub;
-      document.getElementById("story-kicker").textContent = lang.storyKicker;
-      document.getElementById("story-heading").textContent = lang.storyHeading;
-      document.getElementById("story-sub").textContent = lang.storySub;
-      document.getElementById("rec-kicker").textContent = lang.recKicker;
-      document.getElementById("rec-heading").textContent = lang.recHeading;
-      document.getElementById("rec-note").textContent = lang.recNote;
-      document.getElementById("loc-kicker").textContent = lang.locKicker;
-      document.getElementById("loc-heading").textContent = lang.locHeading;
-      document.getElementById("closing-message").textContent = lang.closingMsg;
-
-      // Couple & Venue Details
       document.getElementById("box-monogram-text").textContent = INVITE_CONFIG.monogram;
       document.getElementById("hero-groom").textContent = INVITE_CONFIG.groomName;
       document.getElementById("hero-groom-parents").textContent = INVITE_CONFIG.groomParents;
       document.getElementById("hero-bride").textContent = INVITE_CONFIG.brideName;
-      document.getElementById("hero-bride-parents").textContent = INVITE_CONFIG.brideParents;
 
       document.getElementById("std-date-text").textContent = INVITE_CONFIG.weddingDateDisplay;
       document.getElementById("std-pheras-text").textContent = INVITE_CONFIG.pherasTimeDisplay;
@@ -1491,24 +1270,20 @@
       document.getElementById("rec-venue").textContent = INVITE_CONFIG.receptionVenue;
       document.getElementById("loc-full-address").textContent = INVITE_CONFIG.venueFullAddress;
       document.getElementById("closing-families").textContent = INVITE_CONFIG.closingLine;
+      document.getElementById("closing-members").textContent = INVITE_CONFIG.familyMembersLine;
 
       document.getElementById("map-pin-link").href = INVITE_CONFIG.googleMapsUrl;
       document.getElementById("get-directions-btn").href = INVITE_CONFIG.googleMapsUrl;
 
-      // Hero Photo #1 Background
-      const photo1 = INVITE_CONFIG.photos[0]?.url || rasterizeMughalIllustration("palace");
-      document.getElementById("hero-photo-bg").style.backgroundImage = `url('${photo1}')`;
-
-      // YouTube Song Button (shown when no MP3 is attached)
-      const ytBtn = document.getElementById("youtube-song-btn");
-      if (!INVITE_CONFIG.mp3Url && INVITE_CONFIG.youtubeUrl) {
-        ytBtn.href = INVITE_CONFIG.youtubeUrl;
-        ytBtn.classList.remove("hidden");
-        ytBtn.classList.add("inline-flex");
-      } else {
-        ytBtn.classList.add("hidden");
-        ytBtn.classList.remove("inline-flex");
-      }
+      // Hero Photo #1 with graceful botanical fallback if photo1.jpg is not yet uploaded
+      const heroBgEl = document.getElementById("hero-photo-bg");
+      const fallbackHero = rasterizeMughalIllustration("palace");
+      heroBgEl.style.backgroundImage = `url('${fallbackHero}')`;
+      const probeImg = new Image();
+      probeImg.onload = () => {
+        heroBgEl.style.backgroundImage = `url('${INVITE_CONFIG.photos[0].url}')`;
+      };
+      probeImg.src = INVITE_CONFIG.photos[0].url;
     }
 
     /* =====================================================================
@@ -1539,7 +1314,6 @@
         return;
       }
 
-      // Gentle Indian Classical Tanpura & Santoor Chime Synthesis
       try {
         const AudioCtx = window.AudioContext || window.webkitAudioContext;
         webAudioCtx = new AudioCtx();
@@ -1584,9 +1358,7 @@
 
     function stopInviteMusic() {
       isAudioActive = false;
-      if (mp3Element) {
-        mp3Element.pause();
-      }
+      if (mp3Element) mp3Element.pause();
       if (chimeLoop) clearInterval(chimeLoop);
       if (webAudioCtx) {
         webAudioCtx.close();
@@ -1606,7 +1378,7 @@
     });
 
     /* =====================================================================
-       4. FALLING PETALS & GOLD DUST BURST CANVAS (ONLY TRANSFORM/OPACITY)
+       4. FALLING PETALS & GOLD DUST BURST CANVAS
        ===================================================================== */
     const petalCanvas = document.getElementById("petals-canvas");
     const petalCtx = petalCanvas.getContext("2d");
@@ -1716,13 +1488,13 @@
           const span = document.createElement("span");
           span.textContent = ch === " " ? "\u00A0" : ch;
           span.className = "char-reveal";
-          span.style.animationDelay = `${delayStart + i * 0.055}s`;
+          span.style.animationDelay = `${delayStart + i * 0.048}s`;
           el.appendChild(span);
         });
       };
 
       revealText("hero-groom", INVITE_CONFIG.groomName, 0.25);
-      revealText("hero-bride", INVITE_CONFIG.brideName, 0.95);
+      revealText("hero-bride", INVITE_CONFIG.brideName, 1.05);
     }
 
     /* =====================================================================
@@ -1734,7 +1506,6 @@
       const boxEl = document.getElementById("lacquer-box");
       const overlayEl = document.getElementById("opening-overlay");
 
-      // Render blurred parallax jasmine & roses on opening canvas
       const openCanvas = document.getElementById("opening-floral-canvas");
       openCanvas.width = window.innerWidth;
       openCanvas.height = window.innerHeight;
@@ -1747,7 +1518,6 @@
         oCtx.drawImage(spriteImg, openCanvas.width - 155, openCanvas.height - 155, 175, 175);
       };
 
-      // Preload fonts & sprites behind star loader
       document.fonts.ready.then(() => {
         setTimeout(() => {
           loaderEl.classList.add("opacity-0");
@@ -1764,10 +1534,8 @@
         if (isOpened) return;
         isOpened = true;
 
-        // Hinge open 3D carved ivory jaali lid & shine light beams
         boxEl.classList.add("opened");
 
-        // Start drifting petals & fade in music
         if (!petalLoopStarted) {
           petalLoopStarted = true;
           spawnDriftPetals(24);
@@ -1775,7 +1543,6 @@
         }
         playInviteMusic();
 
-        // Zoom camera smoothly into First Page
         setTimeout(() => {
           overlayEl.classList.add("zoom-enter");
           triggerLetterByLetterNames();
@@ -1794,8 +1561,6 @@
     /* =====================================================================
        7. PULL-TO-REVEAL SAVE THE DATE SCROLL + LIVE COUNTDOWN + .ICS FILE
        ===================================================================== */
-    let countdownInterval = null;
-
     function initSaveTheDateScroll() {
       const wrap = document.getElementById("parchment-wrap");
       const sheet = document.getElementById("parchment-sheet");
@@ -1851,7 +1616,6 @@
         }
       });
 
-      // Live Countdown
       const countdownEl = document.getElementById("live-countdown");
       const tickCountdown = () => {
         const target = new Date(INVITE_CONFIG.weddingDateISO).getTime();
@@ -1863,10 +1627,8 @@
         countdownEl.textContent = `${d} DAYS · ${String(h).padStart(2, "0")} HRS · ${String(m).padStart(2, "0")} MIN · ${String(s).padStart(2, "0")} SEC`;
       };
       tickCountdown();
-      if (countdownInterval) clearInterval(countdownInterval);
-      countdownInterval = setInterval(tickCountdown, 1000);
+      setInterval(tickCountdown, 1000);
 
-      // Add to Calendar (.ics download)
       document.getElementById("add-calendar-btn").addEventListener("click", () => {
         const start = new Date(INVITE_CONFIG.weddingDateISO);
         const end = new Date(start.getTime() + 4 * 60 * 60 * 1000);
@@ -1875,13 +1637,13 @@
         const icsLines = [
           "BEGIN:VCALENDAR",
           "VERSION:2.0",
-          "PRODID:-//Royal Wedding Invite//EN",
+          "PRODID:-//Aditya & Maithili Wedding//EN",
           "BEGIN:VEVENT",
           `DTSTART:${toICSDate(start)}`,
           `DTEND:${toICSDate(end)}`,
           `SUMMARY:${INVITE_CONFIG.groomName} & ${INVITE_CONFIG.brideName} Wedding`,
           `LOCATION:${INVITE_CONFIG.venueFullAddress}`,
-          `DESCRIPTION:${INVITE_CONFIG.pherasTimeDisplay} at ${INVITE_CONFIG.venueShort}`,
+          `DESCRIPTION:Wedding Celebrations of Aditya & Maithili in Nagpur (12 Feb - 17 Feb 2027)`,
           "END:VEVENT",
           "END:VCALENDAR"
         ].join("\r\n");
@@ -1890,7 +1652,7 @@
         const url = URL.createObjectURL(blob);
         const link = document.createElement("a");
         link.href = url;
-        link.download = "Wedding-Save-The-Date.ics";
+        link.download = "Aditya-Maithili-Wedding.ics";
         link.click();
         URL.revokeObjectURL(url);
         showToast("Calendar invite (.ics) downloaded");
@@ -1975,7 +1737,6 @@
         });
       }
 
-      // Touch & Pointer Swipe (Strictly one card per swipe)
       let startX = 0;
       let swiping = false;
 
@@ -2008,18 +1769,15 @@
           const iconSVG = getSmallAnimatedIconSVG(fn.scene);
           return `
             <div class="relative h-full w-full flex flex-col justify-between text-center">
-              <!-- Top Mughal Garden Illustrated Scene -->
               <div class="relative h-40 w-full overflow-hidden border-b border-[#b8892f]/45">
                 <img src="${sceneImg}" alt="${fn.name} illustration" class="w-full h-full object-cover" />
                 <div class="absolute inset-0 bg-gradient-to-t from-[#fffdf9] via-transparent to-transparent"></div>
               </div>
 
-              <!-- Animated SVG Icon Badge -->
               <div class="relative z-10 -mt-7 mx-auto w-12 h-12 rounded-full bg-[#fffdf9] border border-[#b8892f] shadow flex items-center justify-center">
                 ${iconSVG}
               </div>
 
-              <!-- Ceremony Details -->
               <div class="px-4 pt-1 pb-2">
                 <h4 class="font-serif-royal text-3xl font-bold text-[#0b5d4b] leading-tight">${fn.name}</h4>
                 <div class="my-1.5 h-[1px] w-14 mx-auto bg-[#b8892f]/55"></div>
@@ -2028,7 +1786,6 @@
                 <p class="text-xs text-[#544d43] mt-0.5">${fn.place}</p>
               </div>
 
-              <!-- Dress Code Pill Row with Color Swatch -->
               <div class="px-4 pb-4">
                 <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#fbf9f4] border border-[#b8892f]/60 shadow-sm">
                   <span class="w-3.5 h-3.5 rounded-full border border-[#b8892f] shrink-0" style="background: ${fn.swatch};"></span>
@@ -2040,17 +1797,20 @@
         }
       });
 
-      // 5. Our Story Photo Carousel
+      // 5. Our Story Photo Carousel (all 6 couple photos with fallback artwork)
       mount3DArchCarousel({
         stageId: "story-carousel",
         dotsId: "story-dots",
         items: INVITE_CONFIG.photos,
         isStory: true,
         buildCardHTML: (photo, idx) => {
-          const imgSrc = photo.url || rasterizeMughalIllustration(photo.theme || "palace");
+          const fallbackSrc = rasterizeMughalIllustration(photo.theme || "palace");
           return `
             <div class="relative h-full w-full flex flex-col justify-end overflow-hidden">
-              <img src="${imgSrc}" alt="Couple memory ${idx + 1}" class="absolute inset-0 w-full h-full object-cover" />
+              <img src="${photo.url}"
+                   onerror="this.onerror=null;this.src='${fallbackSrc}';"
+                   alt="Aditya and Maithili memory ${idx + 1}"
+                   class="absolute inset-0 w-full h-full object-cover object-top" />
               <div class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#042b22]/95 via-[#06392e]/72 to-transparent"></div>
               <div class="relative z-10 p-4 text-center">
                 <p class="font-serif-royal italic text-base text-[#f7e8c4] leading-snug">
@@ -2064,7 +1824,7 @@
     }
 
     /* =====================================================================
-       9. SCROLL PARALLAX, INTERSECTION OBSERVER & CUSTOMIZER DRAWER
+       9. SCROLL PARALLAX & INTERSECTION OBSERVER
        ===================================================================== */
     function initScrollAndObservers() {
       const tl = document.getElementById("floral-tl");
@@ -2094,7 +1854,6 @@
         });
       }, { passive: true });
 
-      // IntersectionObserver for reveals & pausing off-screen animations
       const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
@@ -2108,7 +1867,6 @@
 
       document.querySelectorAll(".section-reveal").forEach((el) => observer.observe(el));
 
-      // Copy Address Button
       document.getElementById("copy-address-btn").addEventListener("click", () => {
         const ta = document.createElement("textarea");
         ta.value = INVITE_CONFIG.venueFullAddress;
@@ -2118,95 +1876,11 @@
         ta.select();
         try {
           document.execCommand("copy");
-          showToast("Address copied to clipboard");
+          showToast("Nagpur venue address copied");
         } catch (err) {
           showToast("Could not copy address");
         }
         document.body.removeChild(ta);
-      });
-    }
-
-    function initCustomizerDrawer() {
-      const modal = document.getElementById("customizer-modal");
-      const openBtn = document.getElementById("open-customizer-btn");
-      const closeBtn = document.getElementById("close-customizer-btn");
-      const form = document.getElementById("customizer-form");
-
-      openBtn.addEventListener("click", () => {
-        document.getElementById("inp-groom").value = INVITE_CONFIG.groomName;
-        document.getElementById("inp-bride").value = INVITE_CONFIG.brideName;
-        document.getElementById("inp-groom-parents").value = INVITE_CONFIG.groomParents;
-        document.getElementById("inp-bride-parents").value = INVITE_CONFIG.brideParents;
-        document.getElementById("inp-date-iso").value = INVITE_CONFIG.weddingDateISO.slice(0, 16);
-        document.getElementById("inp-lang").value = INVITE_CONFIG.language;
-        document.getElementById("inp-venue").value = INVITE_CONFIG.venueFullAddress;
-        document.getElementById("inp-maps").value = INVITE_CONFIG.googleMapsUrl;
-        document.getElementById("inp-closing").value = INVITE_CONFIG.closingLine;
-        modal.classList.remove("hidden");
-        modal.classList.add("flex");
-      });
-
-      closeBtn.addEventListener("click", () => {
-        modal.classList.add("hidden");
-        modal.classList.remove("flex");
-      });
-
-      form.addEventListener("submit", (e) => {
-        e.preventDefault();
-        INVITE_CONFIG.groomName = document.getElementById("inp-groom").value.trim() || INVITE_CONFIG.groomName;
-        INVITE_CONFIG.brideName = document.getElementById("inp-bride").value.trim() || INVITE_CONFIG.brideName;
-        INVITE_CONFIG.groomParents = document.getElementById("inp-groom-parents").value.trim();
-        INVITE_CONFIG.brideParents = document.getElementById("inp-bride-parents").value.trim();
-        INVITE_CONFIG.language = document.getElementById("inp-lang").value;
-        INVITE_CONFIG.venueFullAddress = document.getElementById("inp-venue").value.trim();
-        INVITE_CONFIG.venueShort = INVITE_CONFIG.venueFullAddress.split(",").slice(0, 2).join(",");
-        INVITE_CONFIG.googleMapsUrl = document.getElementById("inp-maps").value.trim();
-        INVITE_CONFIG.closingLine = document.getElementById("inp-closing").value.trim();
-        INVITE_CONFIG.monogram = `${INVITE_CONFIG.groomName[0] || "A"} & ${INVITE_CONFIG.brideName[0] || "A"}`;
-
-        const dtVal = document.getElementById("inp-date-iso").value;
-        if (dtVal) {
-          INVITE_CONFIG.weddingDateISO = dtVal;
-          const dObj = new Date(dtVal);
-          INVITE_CONFIG.weddingDateDisplay = dObj.toLocaleDateString("en-IN", {
-            weekday: "long",
-            day: "numeric",
-            month: "long",
-            year: "numeric"
-          });
-          INVITE_CONFIG.pherasTimeDisplay = `Pheras at ${dObj.toLocaleTimeString("en-IN", {
-            hour: "numeric",
-            minute: "2-digit"
-          })} onwards`;
-        }
-
-        // Local Photos Upload Support
-        const photoFiles = document.getElementById("inp-photos").files;
-        if (photoFiles && photoFiles.length > 0) {
-          INVITE_CONFIG.photos = Array.from(photoFiles).map((file, idx) => ({
-            url: URL.createObjectURL(file),
-            theme: "palace",
-            caption: INVITE_CONFIG.photos[idx]?.caption || "Forever begins with you"
-          }));
-        }
-
-        // Local MP3 Upload Support
-        const mp3Files = document.getElementById("inp-mp3").files;
-        if (mp3Files && mp3Files.length > 0) {
-          INVITE_CONFIG.mp3Url = URL.createObjectURL(mp3Files[0]);
-          if (isAudioActive) {
-            stopInviteMusic();
-            playInviteMusic();
-          }
-        }
-
-        renderInvitationContent();
-        triggerLetterByLetterNames();
-        buildAllCarousels();
-
-        modal.classList.add("hidden");
-        modal.classList.remove("flex");
-        showToast("Invitation updated!");
       });
     }
 
@@ -2217,14 +1891,12 @@
       setTimeout(() => toast.classList.add("opacity-0"), 2400);
     }
 
-    // Initialize Application
     window.addEventListener("DOMContentLoaded", () => {
       renderInvitationContent();
       initOpeningBox();
       initSaveTheDateScroll();
       buildAllCarousels();
       initScrollAndObservers();
-      initCustomizerDrawer();
     });
   </script>
 </body>
